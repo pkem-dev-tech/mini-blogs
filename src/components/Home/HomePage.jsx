@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import Navbar from '../Navbar/Navbar';
 import './Home.css';
-import '../BlogList/ProductList'
+import ProductList from '../BlogList/ProductList'
 function Home() {
     const [note, setNote] = useState([
         { note: 'THE NOTEBOOK', title: 'Developer Notes', desc: 'Short read on code, tool, and  everyday development.' }
