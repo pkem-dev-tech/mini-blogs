@@ -1,64 +1,71 @@
 {
-    "blogs": [
-        {
-            "id": 1,
-            "title": "Getting Started with Modern CSS Grid",
-            "description": "A beginner-friendly guide to building responsive two-dimensional layouts without relying on heavy frameworks.",
-            "author": "Maya Chen"
-        },
-        {
-            "id": 2,
-            "title": "5 Habits That Improved My Daily Focus",
-            "description": "Practical adjustments to notifications, morning routines, and time blocking that cut distractions in half.",
-            "author": "David Kim"
-        },
-        {
-            "id": 3,
-            "title": "Why Static Sites Are Making a Comeback",
-            "description": "Exploring how pre-rendered pages deliver faster load times, stronger security, and lower hosting costs.",
-            "author": "Elena Rostova"
-        },
-        {
-            "id": 4,
-            "title": "Brewing Better Pour-Over Coffee at Home",
-            "description": "Simple tweaks to grind size, water temperature, and pouring rhythm for a cleaner, sweeter cup.",
-            "author": "Lucas Morales"
-        },
-        {
-            "id": 5,
-            "title": "Understanding REST vs. GraphQL APIs",
-            "description": "A side-by-side breakdown of caching, over-fetching, and payload flexibility to help you pick the right architecture.",
-            "author": "Priya Nair"
-        },
-        {
-            "id": 6,
-            "title": "Packing Light for a Two-Week Trip",
-            "description": "How a single carry-on checklist and versatile fabrics remove the stress from multi-city travel.",
-            "author": "Hannah Lindqvist"
-        },
-        {
-            "id": 7,
-            "title": "Debugging Async Code Without Losing Your Mind",
-            "description": "Tips for tracing race conditions, unhandled promise rejections, and timing bugs in JavaScript applications.",
-            "author": "Omar Farooq"
-        },
-        {
-            "id": 8,
-            "title": "Minimalist Desk Setups on a Budget",
-            "description": "Smart lighting, cable management, and monitor placement upgrades that cost less than a hundred dollars.",
-            "author": "Sophie Martin"
-        },
-        {
-            "id": 9,
-            "title": "A Quick Intro to Relational Database Indexing",
-            "description": "Learn how B-tree indexes speed up read queries and when adding too many can slow down writes.",
-            "author": "Daniel Okafor"
-        },
-        {
-            "id": 10,
-            "title": "Keeping Houseplants Alive in Low Light",
-            "description": "Six forgiving indoor plants that thrive in shaded corners along with easy watering guidelines.",
-            "author": "Aiko Tanaka"
-        }
-    ]
+  "blogs": [
+    {
+      "id": "1",
+      "title": "Getting Started with Modern CSS Grid",
+      "description": "A beginner-friendly guide to building responsive two-dimensional layouts without relying on heavy frameworks.",
+      "author": "Maya Chen"
+    },
+    {
+      "id": "2",
+      "title": "5 Habits That Improved My Daily Focus",
+      "description": "Practical adjustments to notifications, morning routines, and time blocking that cut distractions in half.",
+      "author": "David Kim"
+    },
+    {
+      "id": "3",
+      "title": "Why Static Sites Are Making a Comeback",
+      "description": "Exploring how pre-rendered pages deliver faster load times, stronger security, and lower hosting costs.",
+      "author": "Elena Rostova"
+    },
+    {
+      "id": "4",
+      "title": "Brewing Better Pour-Over Coffee at Home",
+      "description": "Simple tweaks to grind size, water temperature, and pouring rhythm for a cleaner, sweeter cup.",
+      "author": "Lucas Morales"
+    },
+    {
+      "id": "5",
+      "title": "Understanding REST vs. GraphQL APIs",
+      "description": "A side-by-side breakdown of caching, over-fetching, and payload flexibility to help you pick the right architecture.",
+      "author": "Priya Nair"
+    },
+    {
+      "id": "6",
+      "title": "Packing Light for a Two-Week Trip",
+      "description": "How a single carry-on checklist and versatile fabrics remove the stress from multi-city travel.",
+      "author": "Hannah Lindqvist"
+    },
+    {
+      "id": "7",
+      "title": "Debugging Async Code Without Losing Your Mind",
+      "description": "Tips for tracing race conditions, unhandled promise rejections, and timing bugs in JavaScript applications.",
+      "author": "Omar Farooq"
+    },
+    {
+      "id": "8",
+      "title": "Minimalist Desk Setups on a Budget",
+      "description": "Smart lighting, cable management, and monitor placement upgrades that cost less than a hundred dollars.",
+      "author": "Sophie Martin"
+    },
+    {
+      "id": "9",
+      "title": "A Quick Intro to Relational Database Indexing",
+      "description": "Learn how B-tree indexes speed up read queries and when adding too many can slow down writes.",
+      "author": "Daniel Okafor"
+    },
+    {
+      "id": "10",
+      "title": "Keeping Houseplants Alive in Low Light",
+      "description": "Six forgiving indoor plants that thrive in shaded corners along with easy watering guidelines.",
+      "author": "Aiko Tanaka"
+    },
+    {
+      "title": "Testing",
+      "description": "Tesing",
+      "author": "Khmer",
+      "id": "Edaciu98OX8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
