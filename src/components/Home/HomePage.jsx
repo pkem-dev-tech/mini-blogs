@@ -1,25 +1,25 @@
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import Navbar from '../Navbar/Navbar';
 import './Home.css';
 import ProductList from '../BlogList/ProductList'
+import useFetch from './useFetch';
 function Home() {
-    const [note, setNote] = useState([
+    const [note] = useState([
         { note: 'THE NOTEBOOK', title: 'Developer Notes', desc: 'Short read on code, tool, and  everyday development.' }
     ]);
-    const [blogs, setBlogs] = useState(null);
-    useEffect(() => {
-        fetch('http://localhost:8000/blogs')
-            .then(res => {
-                if (!res.ok) {
-                    throw Error('could not fetch the data')
-                }
-                return res.json();
-            })
-            .then(data => {
-                setBlogs(data);
-                console.log(data);
-            })
-    }, [])
+
+    const { data: blogs, isPending, error, setData: setBlogs } = useFetch('http://localhost:8000/blogs');
+
+    const handleDelete = (id) => {
+        fetch(`http://localhost:8000/blogs/${id}`, {
+            method: 'DELETE'
+        }).then((res) => {
+            if(!res.ok) {
+                throw new Error('Could not delete the data')
+            }
+            setBlogs(blogs.filter(blog => blog.id !== id));
+        }).catch(err => console.log(err.message));
+    }
     return (
         <div className='Home'>
             <Navbar />
@@ -28,7 +28,9 @@ function Home() {
                 <h1>{note[0].title}</h1>
                 <p>{note[0].desc}</p>
             </div>
-            {blogs && <ProductList blogs={blogs} title="All Blogs" />}
+            {isPending && <div>Loading...</div>}
+            {error && <div>{error}</div>}
+            {blogs && <ProductList blogs={blogs} title="All Blogs" handleDelete={handleDelete} />}
         </div>
     )
 }
