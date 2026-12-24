@@ -76,3 +76,38 @@
         grid-template-columns: 1fr;
     }
 }
+
+.blog-preview a {
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.blog-preview button {
+    align-self: flex-end;
+    margin-top: 16px;
+    padding: 8px 16px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #ffffff;
+    background-color: #7c3aed;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.blog-preview button:hover {
+    background-color: #6d28d9;
+}
+
+@media (prefers-color-scheme: dark) {
+    .blog-preview button {
+        background-color: #7c3aed;
+    }
+
+    .blog-preview button:hover {
+        background-color: #8b5cf6;
+    }
+}

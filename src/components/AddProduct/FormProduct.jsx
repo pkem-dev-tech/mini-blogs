@@ -30,14 +30,12 @@ function AddFormProduct() {
             .then((data) => {
                 console.log("New blog added", data);
                 setIsPending(false);
-                navigate(`/blogs/${data.id}`);
+                navigate(`/`);
             })
             .catch((err) => {
                 console.error(err);
-                setIsPending(false);
+                setIsPending(true);
             });
-
-
     }
 
 
@@ -59,9 +57,7 @@ function AddFormProduct() {
                     {isPending ? "Adding..." : "Add Note"}
                 </button>
             </form>
-            <h2>{title}</h2>
-            <h2>{description}</h2>
-            <h2>{author}</h2>
+
         </div>
     )
 }
