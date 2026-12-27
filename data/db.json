@@ -55,10 +55,10 @@
       "author": "Daniel Okafor"
     },
     {
-      "id": "10",
       "title": "Keeping Houseplants Alive in Low Light",
       "description": "Six forgiving indoor plants that thrive in shaded corners along with easy watering guidelines.",
-      "author": "Aiko Tanaka"
+      "author": "Aiko Tanak",
+      "id": "10"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

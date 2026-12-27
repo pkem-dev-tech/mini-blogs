@@ -1,9 +1,10 @@
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import './ProductList.css';
 
 function ProductList(props) {
 
     const blogs = props.blogs;
+    const navigate = useNavigate();
     return (
         <div className="product-list">
             {blogs.map(blog => (
@@ -13,7 +14,10 @@ function ProductList(props) {
                         {blog.description && <p className="blog-description">{blog.description}</p>}
                         <p className="blog-author">by: {blog.author}</p>
                     </Link>
-                    <button onClick={() => props.handleDelete(blog.id)}>delete</button>
+                    <div className="blog-actions">
+                        <button onClick={() => navigate(`/edit/${blog.id}`)}>update</button>
+                        <button onClick={() => props.handleDelete(blog.id)}>delete</button>
+                    </div>
                 </div>
             ))}
         </div>

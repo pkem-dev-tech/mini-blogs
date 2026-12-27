@@ -111,3 +111,14 @@
         background-color: #8b5cf6;
     }
 }
+
+.blog-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.blog-actions button {
+    margin-top: 0;
+}
